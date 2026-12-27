@@ -1,0 +1,31 @@
+-- Copyright (C) Dave Goel 2026--now. See LICENSE.
+module
+
+public import ZeroLossLocalSmoothing.Defs
+public import ZeroLossLocalSmoothing.Inputs
+public import ZeroLossLocalSmoothing.Nonvacuity
+public import ZeroLossLocalSmoothing.Proofs.Exponents
+public import ZeroLossLocalSmoothing.Proofs.NullLineObstruction
+public import ZeroLossLocalSmoothing.Proofs.FourLightConeMatrix
+public import ZeroLossLocalSmoothing.Proofs.ArchimedesZoneFull
+public import ZeroLossLocalSmoothing.Proofs.BarycentricCapFull
+public import ZeroLossLocalSmoothing.Proofs.Matching3D
+public import ZeroLossLocalSmoothing.Proofs.WideContact3D
+public import ZeroLossLocalSmoothing.Proofs.Wave2Interfaces
+public import ZeroLossLocalSmoothing.Proofs.RadialMultTrivial
+public import ZeroLossLocalSmoothing.Proofs.RadialMultLogBR
+public import ZeroLossLocalSmoothing.Proofs.Mult3D
+public import ZeroLossLocalSmoothing.Proofs.ReductionToDist
+public import ZeroLossLocalSmoothing.Proofs.SingleScale
+public import ZeroLossLocalSmoothing.Proofs.LocalEphi
+public import ZeroLossLocalSmoothing.Proofs.StationaryPhase
+public import ZeroLossLocalSmoothing.Proofs.RadialMultEndpoint
+public import ZeroLossLocalSmoothing.Proofs.ExtensionsAndPolish
+public import ZeroLossLocalSmoothing.Proofs.ContinuousAndWeighted
+public import ZeroLossLocalSmoothing.Proofs.RadialMultCore
+public import ZeroLossLocalSmoothing.Proofs.LocalSmoothing
+public import ZeroLossLocalSmoothing.Proofs.LocalIteration
+public import ZeroLossLocalSmoothing.Proofs.HighDimSph
+public import ZeroLossLocalSmoothing.Proofs.Assembly3D
+public import ZeroLossLocalSmoothing.Paper.StatementsWire
+public import ZeroLossLocalSmoothing.Paper.Statements

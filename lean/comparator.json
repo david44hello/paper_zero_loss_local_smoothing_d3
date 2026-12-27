@@ -1,0 +1,20 @@
+{
+  "challenge_module": "RegistryChallenge",
+  "solution_module": "RegistrySolution",
+  "definition_names": [],
+  "theorem_names": [
+    "ZeroLossLocalSmoothing.Paper.thm_1_2_i_zero_loss_local_smoothing",
+    "ZeroLossLocalSmoothing.Paper.thm_1_2_ii_global_weighted_ls",
+    "ZeroLossLocalSmoothing.Paper.thm_1_1_i_discrete_spherical_measures",
+    "ZeroLossLocalSmoothing.Paper.thm_1_1_ii_continuous_sph",
+    "ZeroLossLocalSmoothing.Paper.thm_1_3_seeger_conjecture_iv",
+    "ZeroLossLocalSmoothing.Paper.thm_1_4_i_lorentz_characterization",
+    "ZeroLossLocalSmoothing.Paper.thm_1_4_ii_log_bochner_riesz"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "enable_nanoda": true
+}
