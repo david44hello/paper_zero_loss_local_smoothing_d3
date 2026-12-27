@@ -1,9 +1,9 @@
 # The Endpoint Local Smoothing Conjecture Holds in Three and Higher Dimensions
 
 **Author:** Dave Goel ([ORCID 0009-0008-7568-1943](https://orcid.org/0009-0008-7568-1943))  
-**Version:** `v2` (2026-12-26)  
+**Version:** `v3` (2026-12-27)  
 **Permanent record:** https://mathpreprints.org/VNTSF.DSBSG  
-**Preprint (Zenodo, v2):** https://doi.org/10.5281/zenodo.25662883  
+**Preprint (Zenodo, v3):** https://doi.org/10.5281/zenodo.25695791  
 **All versions (Zenodo):** https://doi.org/10.5281/zenodo.25643896
 
 ## Abstract
@@ -12,8 +12,8 @@ Sogge's local smoothing conjecture, recently proved by OpenAI, bounds a solution
 
 ## Contents
 
-- `paper/zero_loss_local_smoothing_d3_v2.pdf`: the paper (v2, 57 pages).
-- `paper/zero_loss_local_smoothing_d3_v2.tex`: its LaTeX source.
+- `paper/zero_loss_local_smoothing_d3_v3.pdf`: the paper (v3, 57 pages).
+- `paper/zero_loss_local_smoothing_d3_v3.tex`: its LaTeX source.
 - `lean/`: Lean 4 formalization of the main theorems of version 2 (see [`lean/README.md`](lean/README.md)).
 - `SHA256SUMS`: checksums of the files.
 
